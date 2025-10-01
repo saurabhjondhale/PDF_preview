@@ -10,13 +10,13 @@ from PIL import Image
 # -----------------------------
 # 1️⃣ Configuration
 # -----------------------------
-FOLDER_PATH = "/media/heritage-foundation/Seagate Hub/office_server/Showcase_10/Pustimarg Ke Granth"
+FOLDER_PATH = ""
 PREVIEW_FOLDER = Path(FOLDER_PATH) / "previews"
 PORT = 8000
 PREVIEW_FOLDER.mkdir(exist_ok=True)
 
 # Company logo path
-LOGO_PATH = "/home/heritage-foundation/Office/first_last/logo.jpeg" 
+LOGO_PATH = "" 
 
 # -----------------------------
 # 2️⃣ Create truncated preview PDFs
